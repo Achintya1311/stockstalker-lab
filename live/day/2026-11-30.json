@@ -343,7 +343,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 1359.3,
+        "close": 1328.9,
+        "move_pct": -2.236445229162054,
+        "move_rs": -30.399999999999864,
+        "hit": false,
+        "late": false
       },
       {
         "symbol": "HYUNDAI",
@@ -685,7 +691,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 2014.5,
+        "close": 1986.0,
+        "move_pct": -1.4147431124348464,
+        "move_rs": -28.5,
+        "hit": false,
+        "late": false
       },
       {
         "symbol": "BHARTIARTL",
@@ -1032,7 +1044,13 @@
           }
         ],
         "checks_agree": 5,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 2089.0,
+        "close": 2146.3,
+        "move_pct": 2.7429392053614166,
+        "move_rs": 57.30000000000018,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "ADANIGREEN",
@@ -1370,7 +1388,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 1342.9,
+        "close": 1274.8,
+        "move_pct": -5.071114751656869,
+        "move_rs": -68.10000000000014,
+        "hit": false,
+        "late": false
       },
       {
         "symbol": "ADANIENT",
@@ -1708,7 +1732,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 2650.1,
+        "close": 2639.1,
+        "move_pct": -0.4150786762763703,
+        "move_rs": -11.0,
+        "hit": false,
+        "late": false
       }
     ],
     "bearish": [
@@ -2048,7 +2078,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 1890.4,
+        "close": 1930.0,
+        "move_pct": 2.094794752433349,
+        "move_rs": 39.59999999999991,
+        "hit": false,
+        "late": false
       },
       {
         "symbol": "HAL",
@@ -2381,7 +2417,13 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 5090.0,
+        "close": 5274.2,
+        "move_pct": 3.6188605108054883,
+        "move_rs": 184.19999999999982,
+        "hit": false,
+        "late": false
       }
     ]
   },

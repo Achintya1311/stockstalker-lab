@@ -347,7 +347,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "SONACOMS",
@@ -685,7 +686,8 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "APARINDS",
@@ -1023,7 +1025,8 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "KAYNES",
@@ -1356,7 +1359,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "KEI",
@@ -1699,7 +1703,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       }
     ],
     "bearish": [
@@ -2034,7 +2039,8 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "ANGELONE",
@@ -2372,7 +2378,8 @@
           }
         ],
         "checks_agree": 5,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "TCS",
@@ -2719,7 +2726,8 @@
           }
         ],
         "checks_agree": 1,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "TORNTPHARM",
@@ -3057,7 +3065,8 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "GLENMARK",
@@ -3399,7 +3408,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       }
     ]
   },

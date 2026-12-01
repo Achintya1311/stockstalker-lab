@@ -339,7 +339,12 @@
         ],
         "checks_agree": 3,
         "checks_total": 6,
-        "late": false
+        "late": false,
+        "open": 1361.0,
+        "close": 1424.1,
+        "move_pct": 4.636296840558396,
+        "move_rs": 63.09999999999991,
+        "hit": true
       },
       {
         "symbol": "TCS",
@@ -683,7 +688,12 @@
         ],
         "checks_agree": 3,
         "checks_total": 6,
-        "late": false
+        "late": false,
+        "open": 2420.0,
+        "close": 2572.5,
+        "move_pct": 6.301652892561993,
+        "move_rs": 152.5,
+        "hit": true
       },
       {
         "symbol": "TECHM",
@@ -1027,7 +1037,12 @@
         ],
         "checks_agree": 4,
         "checks_total": 6,
-        "late": false
+        "late": false,
+        "open": 1757.0,
+        "close": 1813.9,
+        "move_pct": 3.2384746727376346,
+        "move_rs": 56.90000000000009,
+        "hit": true
       },
       {
         "symbol": "SOLARINDS",
@@ -1371,7 +1386,12 @@
         ],
         "checks_agree": 3,
         "checks_total": 6,
-        "late": false
+        "late": false,
+        "open": 18710.0,
+        "close": 19450.0,
+        "move_pct": 3.9551042223409993,
+        "move_rs": 740.0,
+        "hit": true
       },
       {
         "symbol": "OIL",
@@ -1710,7 +1730,12 @@
         ],
         "checks_agree": 1,
         "checks_total": 6,
-        "late": false
+        "late": false,
+        "open": 429.9,
+        "close": 433.45,
+        "move_pct": 0.8257734356827306,
+        "move_rs": 3.5500000000000114,
+        "hit": true
       }
     ],
     "bearish": [
@@ -2055,7 +2080,12 @@
         ],
         "checks_agree": 3,
         "checks_total": 6,
-        "late": false
+        "late": false,
+        "open": 1086.0,
+        "close": 1071.3,
+        "move_pct": -1.3535911602210016,
+        "move_rs": -14.700000000000045,
+        "hit": true
       },
       {
         "symbol": "BLUESTARCO",
@@ -2398,7 +2428,12 @@
         ],
         "checks_agree": 3,
         "checks_total": 6,
-        "late": false
+        "late": false,
+        "open": 1789.0,
+        "close": 1735.0,
+        "move_pct": -3.0184460592509788,
+        "move_rs": -54.0,
+        "hit": true
       },
       {
         "symbol": "IREDA",
@@ -2741,7 +2776,12 @@
         ],
         "checks_agree": 3,
         "checks_total": 6,
-        "late": false
+        "late": false,
+        "open": 132.37,
+        "close": 125.59,
+        "move_pct": -5.12200649694039,
+        "move_rs": -6.780000000000001,
+        "hit": true
       },
       {
         "symbol": "IDFCFIRSTB",
@@ -3089,7 +3129,12 @@
         ],
         "checks_agree": 4,
         "checks_total": 6,
-        "late": false
+        "late": false,
+        "open": 87.3,
+        "close": 86.8,
+        "move_pct": -0.572737686139746,
+        "move_rs": -0.5,
+        "hit": true
       },
       {
         "symbol": "INDUSINDBK",
@@ -3432,7 +3477,12 @@
         ],
         "checks_agree": 4,
         "checks_total": 6,
-        "late": false
+        "late": false,
+        "open": 1004.6,
+        "close": 958.4,
+        "move_pct": -4.5988453115668015,
+        "move_rs": -46.200000000000045,
+        "hit": true
       }
     ]
   },
