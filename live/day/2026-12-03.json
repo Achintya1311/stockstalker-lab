@@ -1,0 +1,62 @@
+{
+  "session": "2026-12-03",
+  "horizon": "day",
+  "asof": "2026-12-02",
+  "generated_at": "2026-12-02T11:58:59.124199+00:00",
+  "label": "provisional",
+  "disclaimer": "Model output in testing. Not investment advice or a recommendation. Not a SEBI-registered research analyst. Every pick is shown, including misses. Provisional strategy: it has not yet passed the lab's validation and test gates (SPEC section 6); train-year results alone do not count. No proven edge yet.",
+  "tables": {
+    "bullish": [],
+    "bearish": []
+  },
+  "experiments": {
+    "bullish": "t04-connors-rsi2-day",
+    "bearish": "composite-v1-day-bearish-day"
+  },
+  "xray": {
+    "asof": "2026-12-02",
+    "path_dates": [],
+    "bullish_strategy": "t04_connors_rsi2@v1",
+    "bearish_strategy": "composite_v1_day_bearish@v1",
+    "n": 0,
+    "stocks": [],
+    "breadth": {
+      "edges_pct": [
+        -4.0,
+        -3.0,
+        -2.0,
+        -1.5,
+        -1.0,
+        -0.5,
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "up": 0,
+      "down": 0,
+      "n": 0
+    },
+    "bullish_experiment": "t04-connors-rsi2-day",
+    "bearish_experiment": "composite-v1-day-bearish-day"
+  }
+}
