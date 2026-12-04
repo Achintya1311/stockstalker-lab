@@ -333,7 +333,13 @@
           }
         ],
         "checks_agree": 5,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 596.0,
+        "close": 604.0,
+        "move_pct": 1.342281879194629,
+        "move_rs": 8.0,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "KARURVYSYA",
@@ -680,7 +686,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 332.95,
+        "close": 327.5,
+        "move_pct": -1.6368824147769856,
+        "move_rs": -5.449999999999989,
+        "hit": false,
+        "late": false
       },
       {
         "symbol": "ADANIENT",
@@ -1018,7 +1030,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 2611.1,
+        "close": 2612.9,
+        "move_pct": 0.0689364635594325,
+        "move_rs": 1.800000000000182,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "PNBHOUSING",
@@ -1351,7 +1369,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 1130.0,
+        "close": 1162.8,
+        "move_pct": 2.9026548672566266,
+        "move_rs": 32.799999999999955,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "INDUSINDBK",
@@ -1698,7 +1722,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 923.0,
+        "close": 919.35,
+        "move_pct": -0.3954496208017355,
+        "move_rs": -3.6499999999999773,
+        "hit": false,
+        "late": false
       }
     ],
     "bearish": [
@@ -2033,7 +2063,13 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 1470.0,
+        "close": 1470.0,
+        "move_pct": 0.0,
+        "move_rs": 0.0,
+        "hit": false,
+        "late": false
       }
     ]
   },
