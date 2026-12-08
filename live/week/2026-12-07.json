@@ -343,7 +343,8 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "JSWSTEEL",
@@ -676,7 +677,8 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "IDEA",
@@ -1019,7 +1021,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "COALINDIA",
@@ -1357,7 +1360,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "BANDHANBNK",
@@ -1700,7 +1704,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       }
     ],
     "bearish": [
@@ -2035,7 +2040,8 @@
           }
         ],
         "checks_agree": 1,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "DIVISLAB",
@@ -2377,7 +2383,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "FORCEMOT",
@@ -2714,7 +2721,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "MCX",
@@ -3056,7 +3064,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "BOSCHLTD",
@@ -3398,7 +3407,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       }
     ]
   },

@@ -348,7 +348,12 @@
         ],
         "checks_agree": 2,
         "checks_total": 6,
-        "late": false
+        "late": false,
+        "open": 1554.9,
+        "close": 1587.7,
+        "move_pct": 2.1094604154608065,
+        "move_rs": 32.799999999999955,
+        "hit": true
       },
       {
         "symbol": "SONACOMS",
@@ -687,7 +692,12 @@
         ],
         "checks_agree": 4,
         "checks_total": 6,
-        "late": false
+        "late": false,
+        "open": 880.0,
+        "close": 958.5,
+        "move_pct": 8.920454545454536,
+        "move_rs": 78.5,
+        "hit": true
       },
       {
         "symbol": "APARINDS",
@@ -1026,7 +1036,12 @@
         ],
         "checks_agree": 3,
         "checks_total": 6,
-        "late": false
+        "late": false,
+        "open": 14330.0,
+        "close": 15567.0,
+        "move_pct": 8.632240055826944,
+        "move_rs": 1237.0,
+        "hit": true
       },
       {
         "symbol": "KAYNES",
@@ -1360,7 +1375,12 @@
         ],
         "checks_agree": 2,
         "checks_total": 6,
-        "late": false
+        "late": false,
+        "open": 2760.1,
+        "close": 2747.0,
+        "move_pct": -0.4746204847650426,
+        "move_rs": -13.099999999999909,
+        "hit": false
       },
       {
         "symbol": "KEI",
@@ -1704,7 +1724,12 @@
         ],
         "checks_agree": 2,
         "checks_total": 6,
-        "late": false
+        "late": false,
+        "open": 3769.1,
+        "close": 3685.0,
+        "move_pct": -2.2313019023108893,
+        "move_rs": -84.09999999999991,
+        "hit": false
       }
     ],
     "bearish": [
@@ -2040,7 +2065,12 @@
         ],
         "checks_agree": 4,
         "checks_total": 6,
-        "late": false
+        "late": false,
+        "open": 1190.0,
+        "close": 1206.9,
+        "move_pct": 1.4201680672268902,
+        "move_rs": 16.90000000000009,
+        "hit": false
       },
       {
         "symbol": "ANGELONE",
@@ -2379,7 +2409,12 @@
         ],
         "checks_agree": 5,
         "checks_total": 6,
-        "late": false
+        "late": false,
+        "open": 380.05,
+        "close": 389.45,
+        "move_pct": 2.4733587685830782,
+        "move_rs": 9.399999999999977,
+        "hit": false
       },
       {
         "symbol": "TCS",
@@ -2727,7 +2762,12 @@
         ],
         "checks_agree": 1,
         "checks_total": 6,
-        "late": false
+        "late": false,
+        "open": 2581.9,
+        "close": 2546.0,
+        "move_pct": -1.3904488942251825,
+        "move_rs": -35.90000000000009,
+        "hit": true
       },
       {
         "symbol": "TORNTPHARM",
@@ -3066,7 +3106,12 @@
         ],
         "checks_agree": 4,
         "checks_total": 6,
-        "late": false
+        "late": false,
+        "open": 5030.0,
+        "close": 5000.5,
+        "move_pct": -0.5864811133200809,
+        "move_rs": -29.5,
+        "hit": true
       },
       {
         "symbol": "GLENMARK",
@@ -3409,7 +3454,12 @@
         ],
         "checks_agree": 2,
         "checks_total": 6,
-        "late": false
+        "late": false,
+        "open": 2834.9,
+        "close": 3015.6,
+        "move_pct": 6.3741225440050675,
+        "move_rs": 180.69999999999982,
+        "hit": false
       }
     ]
   },

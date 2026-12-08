@@ -343,7 +343,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 1556.4,
+        "close": 1552.9,
+        "move_pct": -0.22487792341300272,
+        "move_rs": -3.5,
+        "hit": false,
+        "late": false
       },
       {
         "symbol": "CHOLAFIN",
@@ -676,7 +682,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 1731.9,
+        "close": 1716.8,
+        "move_pct": -0.8718748195623349,
+        "move_rs": -15.100000000000136,
+        "hit": false,
+        "late": false
       },
       {
         "symbol": "MPHASIS",
@@ -1014,7 +1026,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 2377.0,
+        "close": 2480.0,
+        "move_pct": 4.333193100546917,
+        "move_rs": 103.0,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "GODREJPROP",
@@ -1347,7 +1365,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 1825.6,
+        "close": 1791.0,
+        "move_pct": -1.895267309377735,
+        "move_rs": -34.59999999999991,
+        "hit": false,
+        "late": false
       },
       {
         "symbol": "ULTRACEMCO",
@@ -1680,7 +1704,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 11924.0,
+        "close": 12070.0,
+        "move_pct": 1.2244213351224387,
+        "move_rs": 146.0,
+        "hit": true,
+        "late": false
       }
     ],
     "bearish": []
