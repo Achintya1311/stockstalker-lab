@@ -72,7 +72,7 @@
           "n_hits": 25
         }
       },
-      "market_line": 0.44275283081709066
+      "market_line": 0.4427528308170908
     },
     "day_bearish": {
       "n_picks": 133,
@@ -220,7 +220,7 @@
           "n_hits": 8
         }
       },
-      "market_line": 0.3807818619403009
+      "market_line": 0.38078186194030084
     },
     "week_bearish": {
       "n_picks": 65,
@@ -294,7 +294,7 @@
           "n_hits": 9
         }
       },
-      "market_line": 0.6166467242166356
+      "market_line": 0.6166467242166357
     },
     "description": "Exam: the go-live strategies replayed once, in the first live run, on every session from 3 Aug 2026 up to go-live, using only data available before each session, then scored the same way as live picks. It was written after those sessions, so it is a back-test, not a live record. The live record starts on frozen_before.",
     "frozen_before": "2026-11-02"
@@ -340,7 +340,7 @@
           "n_hits": 5
         }
       },
-      "market_line": 0.5322417298593682
+      "market_line": 0.5322417298593681
     },
     "day_bearish": {
       "n_picks": 53,
@@ -466,7 +466,7 @@
           "n_hits": 0
         }
       },
-      "market_line": 0.42197959384996975
+      "market_line": 0.4219795938499697
     }
   }
 }

@@ -338,7 +338,8 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "late": false
       },
       {
         "symbol": "PIDILITIND",
@@ -676,7 +677,8 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "late": false
       },
       {
         "symbol": "PGEL",
@@ -1014,7 +1016,8 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "late": false
       },
       {
         "symbol": "LODHA",
@@ -1352,7 +1355,8 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 5
+        "checks_total": 5,
+        "late": false
       }
     ],
     "bearish": [
@@ -1691,7 +1695,8 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 5
+        "checks_total": 5,
+        "late": false
       },
       {
         "symbol": "MPHASIS",
@@ -2029,7 +2034,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 5
+        "checks_total": 5,
+        "late": false
       },
       {
         "symbol": "LTM",
@@ -2370,7 +2376,8 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 4
+        "checks_total": 4,
+        "late": false
       }
     ]
   },
