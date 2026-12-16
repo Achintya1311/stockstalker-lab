@@ -338,7 +338,8 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "late": false
       },
       {
         "symbol": "PGEL",
@@ -676,7 +677,8 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "late": false
       },
       {
         "symbol": "BHEL",
@@ -1014,7 +1016,8 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "late": false
       },
       {
         "symbol": "TVSMOTOR",
@@ -1352,7 +1355,8 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 5
+        "checks_total": 5,
+        "late": false
       },
       {
         "symbol": "HEROMOTOCO",
@@ -1699,7 +1703,8 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 5
+        "checks_total": 5,
+        "late": false
       }
     ],
     "bearish": [
@@ -2038,7 +2043,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 5
+        "checks_total": 5,
+        "late": false
       },
       {
         "symbol": "ANGELONE",
@@ -2366,7 +2372,8 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "late": false
       }
     ]
   },
