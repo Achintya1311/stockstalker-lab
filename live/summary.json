@@ -72,7 +72,7 @@
           "n_hits": 25
         }
       },
-      "market_line": 0.44275283081709077
+      "market_line": 0.44275283081709066
     },
     "day_bearish": {
       "n_picks": 133,
@@ -146,7 +146,7 @@
           "n_hits": 24
         }
       },
-      "market_line": 0.5481845759964704
+      "market_line": 0.5481845759964705
     },
     "week_bullish": {
       "n_picks": 65,
@@ -344,7 +344,7 @@
           "n_hits": 5
         }
       },
-      "market_line": 0.5322417298593682
+      "market_line": 0.5322417298593681
     },
     "day_bearish": {
       "n_picks": 55,
@@ -390,7 +390,7 @@
           "n_hits": 0
         }
       },
-      "market_line": 0.4602299150982194
+      "market_line": 0.46022991509821926
     },
     "week_bullish": {
       "n_picks": 30,
