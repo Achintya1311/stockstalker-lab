@@ -338,7 +338,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 1741.0,
+        "close": 1760.6,
+        "move_pct": 1.1257897759908042,
+        "move_rs": 19.59999999999991,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "INDHOTEL",
@@ -676,7 +682,13 @@
           }
         ],
         "checks_agree": 5,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 900.0,
+        "close": 904.7,
+        "move_pct": 0.5222222222222239,
+        "move_rs": 4.7000000000000455,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "HEROMOTOCO",
@@ -1023,7 +1035,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 5278.5,
+        "close": 5338.0,
+        "move_pct": 1.1272141706924366,
+        "move_rs": 59.5,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "PIDILITIND",
@@ -1356,7 +1374,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 1599.0,
+        "close": 1602.3,
+        "move_pct": 0.20637898686679534,
+        "move_rs": 3.2999999999999545,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "MARUTI",
@@ -1698,7 +1722,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 13531.0,
+        "close": 13576.0,
+        "move_pct": 0.33256965486661016,
+        "move_rs": 45.0,
+        "hit": true,
+        "late": false
       }
     ],
     "bearish": [
@@ -2038,7 +2068,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 83.0,
+        "close": 82.6,
+        "move_pct": -0.48192771084337727,
+        "move_rs": -0.4000000000000057,
+        "hit": true,
+        "late": false
       }
     ]
   },
