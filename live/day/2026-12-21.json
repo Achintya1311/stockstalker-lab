@@ -338,7 +338,13 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 5527.0,
+        "close": 5545.0,
+        "move_pct": 0.32567396417586547,
+        "move_rs": 18.0,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "UNOMINDA",
@@ -671,7 +677,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 1374.8,
+        "close": 1339.2,
+        "move_pct": -2.5894675589176575,
+        "move_rs": -35.59999999999991,
+        "hit": false,
+        "late": false
       },
       {
         "symbol": "PNBHOUSING",
@@ -1004,7 +1016,13 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 1105.0,
+        "close": 1089.0,
+        "move_pct": -1.4479638009049722,
+        "move_rs": -16.0,
+        "hit": false,
+        "late": false
       }
     ],
     "bearish": [
@@ -1343,7 +1361,13 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 2276.3,
+        "close": 2168.7,
+        "move_pct": -4.726969204410681,
+        "move_rs": -107.60000000000036,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "ALKEM",
@@ -1671,7 +1695,13 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 5399.0,
+        "close": 5270.5,
+        "move_pct": -2.3800703834043313,
+        "move_rs": -128.5,
+        "hit": true,
+        "late": false
       }
     ]
   },

@@ -348,7 +348,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "INOXWIND",
@@ -681,7 +682,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "UJJIVANSFB",
@@ -1028,7 +1030,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "IDEA",
@@ -1366,7 +1369,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "CONCOR",
@@ -1709,7 +1713,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       }
     ],
     "bearish": [
@@ -2053,7 +2058,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "SYRMA",
@@ -2386,7 +2392,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "LAURUSLABS",
@@ -2728,7 +2735,8 @@
           }
         ],
         "checks_agree": 1,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "BANKINDIA",
@@ -3070,7 +3078,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       },
       {
         "symbol": "KPITTECH",
@@ -3417,7 +3426,8 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 6
+        "checks_total": 6,
+        "late": false
       }
     ]
   },
