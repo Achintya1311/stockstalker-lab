@@ -72,7 +72,7 @@
           "n_hits": 25
         }
       },
-      "market_line": 0.4427528308170906
+      "market_line": 0.44275283081709066
     },
     "day_bearish": {
       "n_picks": 133,
@@ -146,7 +146,7 @@
           "n_hits": 24
         }
       },
-      "market_line": 0.5481845759964704
+      "market_line": 0.5481845759964705
     },
     "week_bullish": {
       "n_picks": 65,
@@ -294,16 +294,16 @@
           "n_hits": 9
         }
       },
-      "market_line": 0.6166467242166357
+      "market_line": 0.6166467242166356
     },
     "description": "Exam: the go-live strategies replayed once, in the first live run, on every session from 3 Aug 2026 up to go-live, using only data available before each session, then scored the same way as live picks. It was written after those sessions, so it is a back-test, not a live record. The live record starts on frozen_before.",
     "frozen_before": "2026-11-02"
   },
   "live": {
     "day_bullish": {
-      "n_picks": 94,
-      "n_scored": 75,
-      "n_hits": 36,
+      "n_picks": 99,
+      "n_scored": 80,
+      "n_hits": 41,
       "by_week": {
         "2026-W45": {
           "n_picks": 3,
@@ -334,8 +334,8 @@
           "n_hits": 5
         },
         "2026-W52": {
-          "n_picks": 13,
-          "n_hits": 3
+          "n_picks": 18,
+          "n_hits": 8
         }
       },
       "by_month": {
@@ -344,11 +344,11 @@
           "n_hits": 23
         },
         "2026-12": {
-          "n_picks": 42,
-          "n_hits": 13
+          "n_picks": 47,
+          "n_hits": 18
         }
       },
-      "market_line": 0.510024098423033
+      "market_line": 0.514754999365831
     },
     "day_bearish": {
       "n_picks": 58,
@@ -398,7 +398,7 @@
           "n_hits": 3
         }
       },
-      "market_line": 0.48280049042404777
+      "market_line": 0.4778162796067502
     },
     "week_bullish": {
       "n_picks": 35,
@@ -444,7 +444,7 @@
           "n_hits": 5
         }
       },
-      "market_line": 0.5144499942622802
+      "market_line": 0.5236243061888858
     },
     "week_bearish": {
       "n_picks": 35,
@@ -490,7 +490,7 @@
           "n_hits": 3
         }
       },
-      "market_line": 0.480962849774417
+      "market_line": 0.4717885378478116
     }
   }
 }

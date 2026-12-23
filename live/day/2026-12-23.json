@@ -338,7 +338,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 5410.0,
+        "close": 5412.5,
+        "move_pct": 0.046210720887240875,
+        "move_rs": 2.5,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "PNBHOUSING",
@@ -671,7 +677,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 1066.0,
+        "close": 1089.9,
+        "move_pct": 2.242026266416519,
+        "move_rs": 23.90000000000009,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "MAHABANK",
@@ -999,7 +1011,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 84.88,
+        "close": 89.9,
+        "move_pct": 5.9142318567389385,
+        "move_rs": 5.02000000000001,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "OBEROIRLTY",
@@ -1327,7 +1345,13 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 1761.0,
+        "close": 1804.6,
+        "move_pct": 2.475865985235659,
+        "move_rs": 43.59999999999991,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "TVSMOTOR",
@@ -1665,7 +1689,13 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 4250.0,
+        "close": 4282.5,
+        "move_pct": 0.764705882352934,
+        "move_rs": 32.5,
+        "hit": true,
+        "late": false
       }
     ],
     "bearish": []
