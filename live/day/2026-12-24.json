@@ -338,7 +338,13 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 5435.5,
+        "close": 5300.0,
+        "move_pct": -2.492870941035785,
+        "move_rs": -135.5,
+        "hit": false,
+        "late": false
       },
       {
         "symbol": "NAUKRI",
@@ -671,7 +677,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 1203.9,
+        "close": 1188.2,
+        "move_pct": -1.3040950245037042,
+        "move_rs": -15.700000000000045,
+        "hit": false,
+        "late": false
       },
       {
         "symbol": "SOLARINDS",
@@ -1009,7 +1021,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 19505.0,
+        "close": 19440.0,
+        "move_pct": -0.33324788515765036,
+        "move_rs": -65.0,
+        "hit": false,
+        "late": false
       },
       {
         "symbol": "KOTAKBANK",
@@ -1356,7 +1374,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 509.0,
+        "close": 510.0,
+        "move_pct": 0.19646365422396617,
+        "move_rs": 1.0,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "UNOMINDA",
@@ -1689,7 +1713,13 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 1341.0,
+        "close": 1335.0,
+        "move_pct": -0.4474272930648726,
+        "move_rs": -6.0,
+        "hit": false,
+        "late": false
       }
     ],
     "bearish": []
