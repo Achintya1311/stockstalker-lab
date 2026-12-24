@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T19:43Z",
-  "rows": 5074242,
-  "symbols": 3911,
+  "generated_at": "2026-12-24T19:40Z",
+  "rows": 5077056,
+  "symbols": 3916,
   "date_start": "2015-01-01",
-  "date_end": "2026-12-23",
-  "trading_days": 2959,
+  "date_end": "2026-12-24",
+  "trading_days": 2960,
   "max_gap_days": 7,
-  "sha256": "839596d0aa33e220f6b36dd75412b67ab95a915d45cf7b19aa7cdf4d3d5e89a0"
+  "sha256": "dad21937e6b0995b34d189bb7c9ed0af291987df06810c56f39a5788cfb71efa"
 }
