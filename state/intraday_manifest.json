@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:28Z",
+  "updated": "2026-12-25T17:25Z",
   "rows": 1588895,
   "symbols": 213,
   "first_ts": "2026-07-29 09:15:00",
@@ -18,6 +18,7 @@
     "2026-12-24": 212
   },
   "failed_last_run": [
+    "BHARATFORG",
     "ICICIPRULI"
   ]
 }
