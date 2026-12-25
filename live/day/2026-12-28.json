@@ -338,7 +338,8 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "late": false
       },
       {
         "symbol": "NAUKRI",
@@ -671,7 +672,8 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "late": false
       },
       {
         "symbol": "SAGILITY",
@@ -1018,7 +1020,8 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "late": false
       },
       {
         "symbol": "SOLARINDS",
@@ -1356,7 +1359,8 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 5
+        "checks_total": 5,
+        "late": false
       },
       {
         "symbol": "UNITDSPR",
@@ -1694,7 +1698,8 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 5
+        "checks_total": 5,
+        "late": false
       }
     ],
     "bearish": []
