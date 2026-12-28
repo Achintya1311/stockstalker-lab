@@ -339,7 +339,12 @@
         ],
         "checks_agree": 4,
         "checks_total": 5,
-        "late": false
+        "late": false,
+        "open": 5300.0,
+        "close": 5293.0,
+        "move_pct": -0.13207547169811207,
+        "move_rs": -7.0,
+        "hit": false
       },
       {
         "symbol": "NAUKRI",
@@ -673,7 +678,12 @@
         ],
         "checks_agree": 4,
         "checks_total": 5,
-        "late": false
+        "late": false,
+        "open": 1174.2,
+        "close": 1149.7,
+        "move_pct": -2.08652699710441,
+        "move_rs": -24.5,
+        "hit": false
       },
       {
         "symbol": "SAGILITY",
@@ -1021,7 +1031,12 @@
         ],
         "checks_agree": 4,
         "checks_total": 5,
-        "late": false
+        "late": false,
+        "open": 40.68,
+        "close": 40.0,
+        "move_pct": -1.671583087512285,
+        "move_rs": -0.6799999999999997,
+        "hit": false
       },
       {
         "symbol": "SOLARINDS",
@@ -1360,7 +1375,12 @@
         ],
         "checks_agree": 2,
         "checks_total": 5,
-        "late": false
+        "late": false,
+        "open": 19400.0,
+        "close": 19680.0,
+        "move_pct": 1.4432989690721598,
+        "move_rs": 280.0,
+        "hit": true
       },
       {
         "symbol": "UNITDSPR",
@@ -1699,7 +1719,12 @@
         ],
         "checks_agree": 3,
         "checks_total": 5,
-        "late": false
+        "late": false,
+        "open": 1332.7,
+        "close": 1332.2,
+        "move_pct": -0.0375178209649607,
+        "move_rs": -0.5,
+        "hit": false
       }
     ],
     "bearish": []
