@@ -146,7 +146,7 @@
           "n_hits": 24
         }
       },
-      "market_line": 0.5481845759964705
+      "market_line": 0.5481845759964704
     },
     "week_bullish": {
       "n_picks": 65,
@@ -294,16 +294,16 @@
           "n_hits": 9
         }
       },
-      "market_line": 0.6166467242166356
+      "market_line": 0.6166467242166357
     },
     "description": "Exam: the go-live strategies replayed once, in the first live run, on every session from 3 Aug 2026 up to go-live, using only data available before each session, then scored the same way as live picks. It was written after those sessions, so it is a back-test, not a live record. The live record starts on frozen_before.",
     "frozen_before": "2026-11-02"
   },
   "live": {
     "day_bullish": {
-      "n_picks": 109,
-      "n_scored": 90,
-      "n_hits": 43,
+      "n_picks": 114,
+      "n_scored": 95,
+      "n_hits": 44,
       "by_week": {
         "2026-W45": {
           "n_picks": 3,
@@ -338,8 +338,8 @@
           "n_hits": 9
         },
         "2026-W53": {
-          "n_picks": 10,
-          "n_hits": 1
+          "n_picks": 15,
+          "n_hits": 2
         }
       },
       "by_month": {
@@ -348,11 +348,11 @@
           "n_hits": 23
         },
         "2026-12": {
-          "n_picks": 57,
-          "n_hits": 20
+          "n_picks": 62,
+          "n_hits": 21
         }
       },
-      "market_line": 0.5087862608790188
+      "market_line": 0.5042124859863224
     },
     "day_bearish": {
       "n_picks": 58,
@@ -402,7 +402,7 @@
           "n_hits": 3
         }
       },
-      "market_line": 0.48382416002802425
+      "market_line": 0.4878618590337014
     },
     "week_bullish": {
       "n_picks": 40,
@@ -452,7 +452,7 @@
           "n_hits": 7
         }
       },
-      "market_line": 0.5264052128694034
+      "market_line": 0.505763011034541
     },
     "week_bearish": {
       "n_picks": 40,
@@ -502,7 +502,7 @@
           "n_hits": 7
         }
       },
-      "market_line": 0.46958102566270665
+      "market_line": 0.490223227497569
     }
   }
 }
