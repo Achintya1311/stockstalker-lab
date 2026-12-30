@@ -146,7 +146,7 @@
           "n_hits": 24
         }
       },
-      "market_line": 0.5481845759964704
+      "market_line": 0.5481845759964705
     },
     "week_bullish": {
       "n_picks": 65,
@@ -301,9 +301,9 @@
   },
   "live": {
     "day_bullish": {
-      "n_picks": 114,
-      "n_scored": 95,
-      "n_hits": 44,
+      "n_picks": 119,
+      "n_scored": 100,
+      "n_hits": 46,
       "by_week": {
         "2026-W45": {
           "n_picks": 3,
@@ -338,8 +338,8 @@
           "n_hits": 9
         },
         "2026-W53": {
-          "n_picks": 15,
-          "n_hits": 2
+          "n_picks": 20,
+          "n_hits": 4
         }
       },
       "by_month": {
@@ -348,14 +348,14 @@
           "n_hits": 23
         },
         "2026-12": {
-          "n_picks": 62,
-          "n_hits": 21
+          "n_picks": 67,
+          "n_hits": 23
         }
       },
-      "market_line": 0.5042124859863224
+      "market_line": 0.49826849835820686
     },
     "day_bearish": {
-      "n_picks": 58,
+      "n_picks": 61,
       "n_scored": 48,
       "n_hits": 23,
       "by_week": {
@@ -390,6 +390,10 @@
         "2026-W52": {
           "n_picks": 2,
           "n_hits": 2
+        },
+        "2026-W53": {
+          "n_picks": 3,
+          "n_hits": 0
         }
       },
       "by_month": {
@@ -398,11 +402,11 @@
           "n_hits": 20
         },
         "2026-12": {
-          "n_picks": 14,
+          "n_picks": 17,
           "n_hits": 3
         }
       },
-      "market_line": 0.4878618590337014
+      "market_line": 0.49377241611353034
     },
     "week_bullish": {
       "n_picks": 40,
@@ -452,7 +456,7 @@
           "n_hits": 7
         }
       },
-      "market_line": 0.505763011034541
+      "market_line": 0.4885611761721558
     },
     "week_bearish": {
       "n_picks": 40,
@@ -502,7 +506,7 @@
           "n_hits": 7
         }
       },
-      "market_line": 0.490223227497569
+      "market_line": 0.5074250623599543
     }
   }
 }
