@@ -220,7 +220,7 @@
           "n_hits": 8
         }
       },
-      "market_line": 0.3807818619403009
+      "market_line": 0.3807818619403008
     },
     "week_bearish": {
       "n_picks": 65,
@@ -301,9 +301,9 @@
   },
   "live": {
     "day_bullish": {
-      "n_picks": 119,
-      "n_scored": 100,
-      "n_hits": 46,
+      "n_picks": 122,
+      "n_scored": 105,
+      "n_hits": 51,
       "by_week": {
         "2026-W45": {
           "n_picks": 3,
@@ -338,8 +338,8 @@
           "n_hits": 9
         },
         "2026-W53": {
-          "n_picks": 20,
-          "n_hits": 4
+          "n_picks": 23,
+          "n_hits": 9
         }
       },
       "by_month": {
@@ -349,15 +349,19 @@
         },
         "2026-12": {
           "n_picks": 67,
-          "n_hits": 23
+          "n_hits": 28
+        },
+        "2027-01": {
+          "n_picks": 3,
+          "n_hits": 0
         }
       },
-      "market_line": 0.49826849835820686
+      "market_line": 0.5072529246784491
     },
     "day_bearish": {
-      "n_picks": 61,
-      "n_scored": 48,
-      "n_hits": 23,
+      "n_picks": 64,
+      "n_scored": 51,
+      "n_hits": 25,
       "by_week": {
         "2026-W45": {
           "n_picks": 19,
@@ -392,8 +396,8 @@
           "n_hits": 2
         },
         "2026-W53": {
-          "n_picks": 3,
-          "n_hits": 0
+          "n_picks": 6,
+          "n_hits": 2
         }
       },
       "by_month": {
@@ -403,10 +407,14 @@
         },
         "2026-12": {
           "n_picks": 17,
-          "n_hits": 3
+          "n_hits": 5
+        },
+        "2027-01": {
+          "n_picks": 3,
+          "n_hits": 0
         }
       },
-      "market_line": 0.49377241611353034
+      "market_line": 0.48504473448774815
     },
     "week_bullish": {
       "n_picks": 40,
@@ -456,7 +464,7 @@
           "n_hits": 7
         }
       },
-      "market_line": 0.4885611761721558
+      "market_line": 0.5023226440620641
     },
     "week_bearish": {
       "n_picks": 40,
@@ -506,7 +514,7 @@
           "n_hits": 7
         }
       },
-      "market_line": 0.5074250623599543
+      "market_line": 0.4936635944700461
     }
   }
 }

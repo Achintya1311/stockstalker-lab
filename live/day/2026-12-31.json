@@ -342,7 +342,13 @@
           }
         ],
         "checks_agree": 5,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 836.5,
+        "close": 847.9,
+        "move_pct": 1.3628212791392702,
+        "move_rs": 11.399999999999977,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "DIXON",
@@ -675,7 +681,13 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 11499.0,
+        "close": 11699.0,
+        "move_pct": 1.7392816766675256,
+        "move_rs": 200.0,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "APARINDS",
@@ -1008,7 +1020,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 13950.0,
+        "close": 14449.0,
+        "move_pct": 3.577060931899645,
+        "move_rs": 499.0,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "UNITDSPR",
@@ -1346,7 +1364,13 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 1318.7,
+        "close": 1340.0,
+        "move_pct": 1.6152271176158361,
+        "move_rs": 21.299999999999955,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "HAL",
@@ -1684,7 +1708,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 5325.0,
+        "close": 5433.0,
+        "move_pct": 2.028169014084513,
+        "move_rs": 108.0,
+        "hit": true,
+        "late": false
       }
     ],
     "bearish": [
@@ -2024,7 +2054,13 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 742.7,
+        "close": 721.0,
+        "move_pct": -2.9217719132893505,
+        "move_rs": -21.700000000000045,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "ONGC",
@@ -2362,7 +2398,13 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 215.5,
+        "close": 217.33,
+        "move_pct": 0.8491879350348119,
+        "move_rs": 1.8300000000000125,
+        "hit": false,
+        "late": false
       },
       {
         "symbol": "BIOCON",
@@ -2699,7 +2741,13 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 444.1,
+        "close": 431.1,
+        "move_pct": -2.927268633190727,
+        "move_rs": -13.0,
+        "hit": true,
+        "late": false
       }
     ]
   },
