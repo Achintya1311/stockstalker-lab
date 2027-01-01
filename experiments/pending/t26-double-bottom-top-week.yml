@@ -1,5 +1,0 @@
-id: t26-double-bottom-top-week
-strategy: strategies.t26_double_bottom_top
-split: train
-horizon: week
-dates: {start: '2015-01-01', end: '2020-12-31'}

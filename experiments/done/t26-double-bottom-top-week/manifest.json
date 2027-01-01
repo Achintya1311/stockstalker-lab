@@ -1,0 +1,9 @@
+{
+  "id": "t26-double-bottom-top-week",
+  "strategy": "strategies.t26_double_bottom_top",
+  "split": "train",
+  "horizon": "week",
+  "n_picks": 448,
+  "n_dates": 207,
+  "pick_log_sha256": "208793379102e5a349dfa05c6687d9e9f5789e17bc76d63073f84e0bc69964d0"
+}

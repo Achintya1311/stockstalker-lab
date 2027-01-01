@@ -2,7 +2,7 @@
 
 Train split only (2015 to 2020), the picks a table would publish, ranked by t (how hard the result is to explain by luck). A **candidate** for the provisional rule (SPEC.md section 10) has at least 500 picks, positive edge and positive directional move after costs; it still needs a validation query. Rebuilt by `engine/run_queue.py` on every replay.
 
-Trials recorded: 461. Gate 2's bar at that count: t >= 4.53.
+Trials recorded: 465. Gate 2's bar at that count: t >= 4.53.
 
 Month rows: four-week holds that overlap week to week; their t is a block t over 8 consecutive pick dates (see each results.md).
 
@@ -81,6 +81,7 @@ Month rows: four-week holds that overlap week to week; their t is a block t over
 | q06r-wide-bar-wick-day | day | bullish | 7300 | 46.84% | 44.96% | 1.88 | 3.32 |  | -0.48 | 100.00% |  |
 | t01-sma-crossover-day | day | bearish | 7178 | 56.37% | 54.48% | 1.89 | 3.30 |  | -0.06 | 100.00% |  |
 | h02-idiosyncratic-volatility-week | week | bearish | 1545 | 54.76% | 50.91% | 3.84 | 3.27 |  | 0.13 | 100.00% | candidate |
+| t26-double-bottom-top-week | week | bearish | 147 | 61.90% | 54.33% | 12.09 | 3.27 |  | 0.67 | 83.33% | too few picks |
 | g-t04-g5-not-day | day | bullish | 2067 | 48.28% | 44.58% | 3.98 | 3.22 |  | -0.44 | 100.00% |  |
 | t10-nr7-narrow-range-day | day | bullish | 5996 | 46.33% | 44.71% | 2.16 | 3.20 |  | -0.49 | 100.00% |  |
 | r02-turtle-soup-day | day | bearish | 3253 | 57.98% | 54.74% | 3.03 | 3.18 |  | -0.06 | 83.33% |  |
@@ -367,6 +368,7 @@ Month rows: four-week holds that overlap week to week; their t is a block t over
 | o04-order-block-composite-day | day | bearish | 5641 | 53.24% | 54.31% | -0.65 | -0.93 |  | -0.18 | 33.33% |  |
 | p02-bollinger-1p5-week | week | bullish | 517 | 45.07% | 48.04% | -2.34 | -0.93 |  | -0.77 | 33.33% |  |
 | t25-heikin-ashi-week | week | bearish | 1051 | 50.71% | 50.51% | -1.49 | -0.94 |  | -0.03 | 33.33% |  |
+| t26-double-bottom-top-week | week | bullish | 209 | 43.06% | 49.11% | -3.51 | -0.94 |  | -0.88 | 66.67% | too few picks |
 | q07-trend-residual-week | week | bullish | 1541 | 47.57% | 48.89% | -1.19 | -0.94 |  | -0.77 | 33.33% |  |
 | composite-v2-week-bullish-g8-x2p0-week | week | bullish | 975 | 47.18% | 49.00% | -1.74 | -1.00 |  | -0.89 | 50.00% |  |
 | t19-obv-divergence-week | week | bullish | 1503 | 47.84% | 48.87% | -1.20 | -1.03 |  | -0.72 | 50.00% |  |
@@ -392,6 +394,7 @@ Month rows: four-week holds that overlap week to week; their t is a block t over
 | t03-rsi-thresholds-day | day | bullish | 4896 | 44.40% | 44.95% | -1.13 | -1.38 |  | -0.59 | 33.33% |  |
 | f03-conditional-reversal-day | day | bullish | 7334 | 44.18% | 44.96% | -0.77 | -1.39 |  | -0.66 | 50.00% |  |
 | t01-sma-crossover-week | week | bullish | 1499 | 47.10% | 48.80% | -1.81 | -1.45 |  | -1.09 | 33.33% |  |
+| t26-double-bottom-top-day | day | bearish | 673 | 49.93% | 54.34% | -3.14 | -1.54 |  | -0.02 | 33.33% |  |
 | q02-return-volume-corr-week | week | bullish | 1545 | 46.99% | 48.89% | -1.90 | -1.58 |  | -0.51 | 33.33% |  |
 | r02-turtle-soup-week | week | bullish | 488 | 44.67% | 49.06% | -4.28 | -1.65 |  | -0.73 | 33.33% | too few picks |
 | h01-amihud-illiquidity-week | week | bearish | 1545 | 48.61% | 50.91% | -2.31 | -1.70 |  | -0.27 | 33.33% |  |
@@ -400,6 +403,7 @@ Month rows: four-week holds that overlap week to week; their t is a block t over
 | c02-turn-of-month-week | week | bearish | 885 | 49.15% | 51.87% | -2.72 | -1.74 |  | -0.45 | 25.00% |  |
 | o00-placebo-day | day | bullish | 7107 | 44.15% | 45.06% | -0.95 | -1.75 |  | -0.56 | 16.67% |  |
 | d02-stock-pcr-confirmatory-week | week | bullish | 661 | 45.54% | 48.88% | -3.99 | -1.76 |  | -0.83 | 16.67% |  |
+| t26-double-bottom-top-day | day | bullish | 871 | 40.64% | 44.55% | -3.25 | -1.77 |  | -0.75 | 33.33% |  |
 | q02-return-volume-corr-day | day | bullish | 7325 | 43.99% | 44.96% | -0.97 | -1.79 |  | -0.61 | 16.67% |  |
 | o04a-no-volume-day | day | bullish | 6673 | 44.04% | 45.06% | -1.08 | -1.79 |  | -0.62 | 16.67% |  |
 | t08-donchian-breakout-20-week | week | bearish | 1218 | 48.93% | 50.68% | -2.72 | -1.80 |  | -0.38 | 16.67% |  |

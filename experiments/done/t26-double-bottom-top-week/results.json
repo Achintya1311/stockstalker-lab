@@ -1,0 +1,215 @@
+{
+  "id": "t26-double-bottom-top-week",
+  "strategy": "strategies.t26_double_bottom_top",
+  "split": "train",
+  "horizon": "week",
+  "pick_log_sha256": "208793379102e5a349dfa05c6687d9e9f5789e17bc76d63073f84e0bc69964d0",
+  "scorer_version": 1,
+  "picks_per_table": 5,
+  "selections": {
+    "top": {
+      "bullish": {
+        "n_picks": 209,
+        "n_dates": 122,
+        "coverage": 0.648936170212766,
+        "accuracy": 0.430622009569378,
+        "market_line": 0.49114209593712277,
+        "edge": -0.03513116697537413,
+        "edge_t": -0.9382365089462193,
+        "directional_move": -0.008838020525018935,
+        "positive_year_share": 0.6666666666666666,
+        "by_year": [
+          {
+            "year": 2015,
+            "n_picks": 20,
+            "accuracy": 0.55,
+            "edge": 0.02738717624469461
+          },
+          {
+            "year": 2016,
+            "n_picks": 39,
+            "accuracy": 0.38461538461538464,
+            "edge": 0.018320340874190696
+          },
+          {
+            "year": 2017,
+            "n_picks": 39,
+            "accuracy": 0.48717948717948717,
+            "edge": 0.026869297329122927
+          },
+          {
+            "year": 2018,
+            "n_picks": 34,
+            "accuracy": 0.47058823529411764,
+            "edge": 0.031061889938279956
+          },
+          {
+            "year": 2019,
+            "n_picks": 31,
+            "accuracy": 0.45161290322580644,
+            "edge": -0.007469939708361505
+          },
+          {
+            "year": 2020,
+            "n_picks": 46,
+            "accuracy": 0.32608695652173914,
+            "edge": -0.22726837091275284
+          }
+        ],
+        "leak_alarm": false
+      },
+      "bearish": {
+        "n_picks": 147,
+        "n_dates": 95,
+        "coverage": 0.5053191489361702,
+        "accuracy": 0.6190476190476191,
+        "market_line": 0.543309679475528,
+        "edge": 0.1209008468402615,
+        "edge_t": 3.265837696671682,
+        "directional_move": 0.006682852793796915,
+        "positive_year_share": 0.8333333333333334,
+        "by_year": [
+          {
+            "year": 2015,
+            "n_picks": 17,
+            "accuracy": 0.5882352941176471,
+            "edge": 0.07409873250789369
+          },
+          {
+            "year": 2016,
+            "n_picks": 19,
+            "accuracy": 0.5263157894736842,
+            "edge": 0.1583834635229167
+          },
+          {
+            "year": 2017,
+            "n_picks": 22,
+            "accuracy": 0.7272727272727273,
+            "edge": 0.15787325584667128
+          },
+          {
+            "year": 2018,
+            "n_picks": 34,
+            "accuracy": 0.6470588235294118,
+            "edge": 0.18733902508892097
+          },
+          {
+            "year": 2019,
+            "n_picks": 32,
+            "accuracy": 0.71875,
+            "edge": 0.17492833191712687
+          },
+          {
+            "year": 2020,
+            "n_picks": 23,
+            "accuracy": 0.43478260869565216,
+            "edge": -0.12155204045776456
+          }
+        ],
+        "leak_alarm": false
+      }
+    },
+    "all": {
+      "bullish": {
+        "n_picks": 219,
+        "n_dates": 122,
+        "coverage": 0.648936170212766,
+        "accuracy": 0.4337899543378995,
+        "market_line": 0.49114209593712277,
+        "edge": -0.033491822713079045,
+        "edge_t": -0.893398636147094,
+        "directional_move": -0.008319920481095531,
+        "positive_year_share": 0.8333333333333334,
+        "by_year": [
+          {
+            "year": 2015,
+            "n_picks": 20,
+            "accuracy": 0.55,
+            "edge": 0.02738717624469461
+          },
+          {
+            "year": 2016,
+            "n_picks": 40,
+            "accuracy": 0.375,
+            "edge": 0.016733039286889104
+          },
+          {
+            "year": 2017,
+            "n_picks": 39,
+            "accuracy": 0.48717948717948717,
+            "edge": 0.026869297329122927
+          },
+          {
+            "year": 2018,
+            "n_picks": 38,
+            "accuracy": 0.4473684210526316,
+            "edge": 0.027887286763676772
+          },
+          {
+            "year": 2019,
+            "n_picks": 36,
+            "accuracy": 0.5,
+            "edge": 0.00919672695830517
+          },
+          {
+            "year": 2020,
+            "n_picks": 46,
+            "accuracy": 0.32608695652173914,
+            "edge": -0.22726837091275284
+          }
+        ],
+        "leak_alarm": false
+      },
+      "bearish": {
+        "n_picks": 147,
+        "n_dates": 95,
+        "coverage": 0.5053191489361702,
+        "accuracy": 0.6190476190476191,
+        "market_line": 0.543309679475528,
+        "edge": 0.1209008468402615,
+        "edge_t": 3.265837696671682,
+        "directional_move": 0.006682852793796913,
+        "positive_year_share": 0.8333333333333334,
+        "by_year": [
+          {
+            "year": 2015,
+            "n_picks": 17,
+            "accuracy": 0.5882352941176471,
+            "edge": 0.07409873250789369
+          },
+          {
+            "year": 2016,
+            "n_picks": 19,
+            "accuracy": 0.5263157894736842,
+            "edge": 0.1583834635229167
+          },
+          {
+            "year": 2017,
+            "n_picks": 22,
+            "accuracy": 0.7272727272727273,
+            "edge": 0.15787325584667128
+          },
+          {
+            "year": 2018,
+            "n_picks": 34,
+            "accuracy": 0.6470588235294118,
+            "edge": 0.18733902508892097
+          },
+          {
+            "year": 2019,
+            "n_picks": 32,
+            "accuracy": 0.71875,
+            "edge": 0.17492833191712687
+          },
+          {
+            "year": 2020,
+            "n_picks": 23,
+            "accuracy": 0.43478260869565216,
+            "edge": -0.12155204045776456
+          }
+        ],
+        "leak_alarm": false
+      }
+    }
+  }
+}
