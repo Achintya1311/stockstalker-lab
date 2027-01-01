@@ -347,7 +347,13 @@
           }
         ],
         "checks_agree": 5,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 2090.0,
+        "close": 2104.0,
+        "move_pct": 0.6698564593301537,
+        "move_rs": 14.0,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "NAVINFLUOR",
@@ -680,7 +686,13 @@
           }
         ],
         "checks_agree": 5,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 11100.0,
+        "close": 11189.0,
+        "move_pct": 0.8018018018018047,
+        "move_rs": 89.0,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "COROMANDEL",
@@ -1018,7 +1030,13 @@
           }
         ],
         "checks_agree": 4,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 1969.9,
+        "close": 1953.6,
+        "move_pct": -0.8274531702117005,
+        "move_rs": -16.300000000000182,
+        "hit": false,
+        "late": false
       }
     ],
     "bearish": [
@@ -1358,7 +1376,13 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 185.98,
+        "close": 187.09,
+        "move_pct": 0.5968383697171786,
+        "move_rs": 1.1100000000000136,
+        "hit": false,
+        "late": false
       },
       {
         "symbol": "CGPOWER",
@@ -1705,7 +1729,13 @@
           }
         ],
         "checks_agree": 2,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 755.35,
+        "close": 749.9,
+        "move_pct": -0.721519825246586,
+        "move_rs": -5.4500000000000455,
+        "hit": true,
+        "late": false
       },
       {
         "symbol": "NATIONALUM",
@@ -2052,7 +2082,13 @@
           }
         ],
         "checks_agree": 3,
-        "checks_total": 5
+        "checks_total": 5,
+        "open": 281.1,
+        "close": 280.3,
+        "move_pct": -0.28459622909996485,
+        "move_rs": -0.8000000000000114,
+        "hit": true,
+        "late": false
       }
     ]
   },
