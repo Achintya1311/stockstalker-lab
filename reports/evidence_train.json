@@ -2429,10 +2429,19 @@
     "block": 1,
     "n": 271,
     "coverage": 0.8770226537216829
+   },
+   "t26-double-bottom-top-week": {
+    "mean": -0.03513116697537413,
+    "lo": -0.10618706339338613,
+    "hi": 0.03797086098908116,
+    "p_le0": 0.833,
+    "block": 1,
+    "n": 122,
+    "coverage": 0.3948220064724919
    }
   },
   "joint": {
-   "n_models": 110,
+   "n_models": 111,
    "block": 1,
    "twins": {
     "b2-a04-relative-week": "a04-52-week-high-week",
@@ -2447,9 +2456,9 @@
     "g-a05b-g5-week": "composite-v1-week-bullish-week"
    },
    "spa": {
-    "lower": 0.273,
-    "consistent": 0.408,
-    "upper": 0.446
+    "lower": 0.2735,
+    "consistent": 0.417,
+    "upper": 0.4535
    },
    "stepm": [],
    "mcs": [
@@ -2552,6 +2561,7 @@
     "t21-minervini-template-week",
     "t23-rs-rating-week",
     "t25-heikin-ashi-week",
+    "t26-double-bottom-top-week",
     "b2-a04-relative-week",
     "b2-m01-relative-week",
     "exit-a01-fixed-week",
@@ -3547,10 +3557,19 @@
     "block": 2,
     "n": 1250,
     "coverage": 0.8520790729379687
+   },
+   "t26-double-bottom-top-day": {
+    "mean": -0.032503236023871326,
+    "lo": -0.06664393901247304,
+    "hi": 0.0031595108185163995,
+    "p_le0": 0.966,
+    "block": 1,
+    "n": 527,
+    "coverage": 0.3592365371506476
    }
   },
   "joint": {
-   "n_models": 109,
+   "n_models": 110,
    "block": 1,
    "twins": {
     "exit-e2a-fixed-day": "e2a-day",
@@ -4594,10 +4613,19 @@
     "block": 1,
     "n": 1284,
     "coverage": 0.8752556237218814
+   },
+   "t26-double-bottom-top-day": {
+    "mean": -0.031449567440809865,
+    "lo": -0.06889311634284152,
+    "hi": 0.008286558080688844,
+    "p_le0": 0.939,
+    "block": 2,
+    "n": 406,
+    "coverage": 0.2767552828902522
    }
   },
   "joint": {
-   "n_models": 107,
+   "n_models": 108,
    "block": 1,
    "twins": {
     "exit-e2a-fixed-day": "e2a-day",
