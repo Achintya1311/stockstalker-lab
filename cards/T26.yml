@@ -1,0 +1,44 @@
+source_url: ""
+author: "Robert D. Edwards and John Magee, Technical Analysis of Stock Trends (1948); pattern statistics by Thomas Bulkowski"
+license: "published books; rules restated in the lab's own words, nothing copied (SPEC.md section 5)"
+published_on: "1948"
+horizon: both
+claim_as_stated: >
+  Two matching lows with a peak between them, followed by a close above that
+  peak, mark a reversal upward; two matching highs mark the reverse. No
+  audited hit rate on NSE stocks.
+rules_plain: |
+  Bullish (bearish is the exact mirror on swing highs).
+  - A swing low is a bar below the 5 lows before it and not above the 5 after it. It counts only once those 5 later bars are visible.
+  - The two most recent swing lows are within 0.6 ATR(14) of each other.
+  - The neckline is the highest high between them, at least 1.8 ATR above the higher low.
+  - The signal session is the first close above the neckline since the second low, at most 40 sessions after it, with no close below the lower low in between.
+  - A first close through the neckline that comes before the second low is confirmed spends the pattern; it never signals.
+  Score = (close - neckline) / ATR(14), signed by side. A shape with no breakout abstains.
+params:
+  swing: 5
+  tolerance_atr: 0.6
+  depth_atr: 1.8
+  max_wait: 40
+  atr_period: 14
+default_params:
+  swing: 5
+  tolerance_atr: 0.6
+  depth_atr: 1.8
+  max_wait: 40
+  atr_period: 14
+assumptions:
+  - "The books describe the shape by eye. The swing width, tolerance, depth and wait are one fixed set chosen before any NSE result; nothing is tuned."
+  - "No prior downtrend (uptrend) and no volume condition is required, though the books prefer both."
+  - "Ranking by distance past the neckline is the lab's choice, not the books'."
+data_needed: "ohlcv"
+testable_now: "yes"
+source: "Edwards and Magee, Technical Analysis of Stock Trends (1948)"
+link: ""
+prior_claim: "Textbooks claim a reversal once the neckline breaks; no audited record"
+red_flags:
+  - "Pre-declared before the replay (1 Jan 2027): breakouts lag on this universe (T08 week-bullish -3.97 and -5.09, T17 -2.20, T20 day-bullish -3.75). Prediction: both bullish tables negative, both bearish tables between -2 and +2. Helps if a side's top-5 edge is at least +2.0 with its interval above 0, at least 4 of 6 positive years and a positive directional move after costs."
+  - "If no side helps, the pattern is not drawn on the desk and is not tuned. A significant wrong-way result is not flipped: fading failed breakouts is already R02."
+  - "Random-walk control (30,000 synthetic driftless charts of 250 sessions, tests/test_t26_double_bottom_top.py noise_control): 43,587 signals, about one per 127 sessions per chart, right 50.4% of the time 5 sessions later. The shape is common in pure noise, so seeing one is no evidence by itself."
+  - "No claim is assumed true (SPEC.md section 5)."
+status: "queued: 2 train replays (day, week), no result yet"
