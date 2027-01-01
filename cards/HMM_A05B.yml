@@ -1,0 +1,29 @@
+source_url: https://www.instagram.com/reel/DhiqOZ1SO8K/
+author: 'idea: @ronequant (HMM regimes for trading); method: Rabiner (1989)'
+license: standard algorithm re-implemented, no code copied (SPEC.md section 5)
+published_on: '2026-12-30'
+claim_as_stated: A hidden Markov model can detect the market regime, and the regime should decide which signals
+  to trust. No figures are given.
+horizon: week
+rules_plain: Fit a two-state Gaussian HMM each pick date to about 299 past equal-weight universe returns. Keep A05B
+  week-bullish picks only when the larger-variance state has probability above 0.5; the complement HMM_A05B_NOT
+  keeps the rest.
+default_params:
+  states: 2
+  tail_dates: 300
+  threshold: 0.5
+data_needed: ohlcv
+testable_now: 'yes'
+source: '@ronequant reel; Rabiner (1989), Proc. IEEE 77(2)'
+link: https://doi.org/10.1109/5.18626
+prior_claim: none quantified
+red_flags:
+- 'A05B is the trigger because G5 (a plain volatility rule) already helped it on train: +3.80 against +2.23 alone.
+  That choice used train results, so this is not an independent discovery.'
+- 'Recorded 1 Jan 2027, before any replay: on the validation years the plain G5 filter (median threshold) fell to
+  +0.19, against +3.80 on train. A train pass for this filter is therefore weak evidence. The pass rule is unchanged.'
+- 'Pre-declared 1 Jan 2027, before any replay: agrees with G5 on most dates and does not beat it. Helps only if
+  the train top-5 edge is above G_A05B_G5 (+3.80), beats its own complement in at least 4 of 6 years, and covers
+  at least 40% of A05B dates. Otherwise the simpler G5 stays.'
+- No verdict until 250 returns exist, so most of 2015 abstains; compare with A05B on the same dates.
+status: queued 1 Jan 2027 (week)
