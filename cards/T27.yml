@@ -1,0 +1,25 @@
+source_url: https://algotradinghub.io/docs/templates
+author: trading convention; template by Algo Trading Hub
+license: definition only, no code copied (SPEC.md section 5)
+published_on: unknown
+claim_as_stated: An index closing in the bottom fifth of its daily range (IBS under 0.2) tends to rise next. Published
+  for the Nasdaq, with unverified backtest claims.
+horizon: day
+rules_plain: IBS = (close - low) / (high - low) of the last bar; score = 0.5 - IBS. Near the low bullish, near the
+  high bearish. No range or an exact midpoint abstains.
+default_params:
+  lookback: 1
+data_needed: ohlcv
+testable_now: 'yes'
+source: Algo Trading Hub templates
+link: https://algotradinghub.io/docs/templates
+prior_claim: unverified vendor backtest on an index
+red_flags:
+- 'Pre-declared 1 Jan 2027, before any replay: both sides within 2 points of zero, and the bullish directional move
+  after costs negative. Helps, bearish (full SPEC 10 rule): top-5 edge at least +2.0, interval above 0, 4 of 6 years,
+  positive directional move. Helps, bullish (edge-only rule): top-5 edge at least +2.0, interval above 0, 4 of 6
+  years.'
+- 'Close relatives already tested: Q06 (wick balance), F01 (body share), F05 and F17 (close location variants).
+  Report top-5 overlap with each.'
+- The claim is about an index; a cross-section of stocks is a different test.
+status: queued 1 Jan 2027 (day)
