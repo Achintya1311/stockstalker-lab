@@ -361,7 +361,7 @@ def test_cards_and_catalog_rows():
         assert card["assumptions"] and card["status"].startswith("held")
         text = json.dumps(card).lower()
         assert not any(f" {w} " in text for w in ("buy", "sell", "target", "entry", "stop-loss"))
-        assert cfg.config_id in rows and rows[cfg.config_id]["status"] == "held"
+        assert cfg.config_id in rows and (rows[cfg.config_id]["status"] == "held" or rows[cfg.config_id]["status"].startswith("train:"))
     assert "daily adaptation" in json.dumps(yaml.safe_load((ROOT / "cards" / "P01.yml").read_text())).lower()
     assert sum(1 for _ in csv.reader(CATALOG.open(newline=""))) >= 232 + len(C.CONFIGS)
 

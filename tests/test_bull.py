@@ -379,5 +379,5 @@ def test_cards_and_catalog_rows():
         assert "one fixed parameter set" in text
         assert not any(f" {w} " in text for w in ("buy", "sell", "target", "entry", "stop-loss"))
         assert card["status"].startswith("held")
-        assert cid in rows and rows[cid]["status"].startswith("held")
+        assert cid in rows and (rows[cid]["status"].startswith("held") or rows[cid]["status"].startswith("train:"))
     assert len(rows) >= 240

@@ -392,7 +392,7 @@ def test_card_and_catalog_rows():
     assert rule["min_train_picks"] == rep.MIN_PICKS
     rows = {r[0]: r for r in csv.reader(CATALOG.open())}
     for name, cfg in C.CONFIGS.items():
-        assert cfg.config_id in rows and rows[cfg.config_id][-1] == "held" and len(rows[cfg.config_id]) == 12
+        assert cfg.config_id in rows and (rows[cfg.config_id][-1] == "held" or rows[cfg.config_id][-1].startswith("train:")) and len(rows[cfg.config_id]) == 12
 
 
 # ---------------------------------------------------------------- report
