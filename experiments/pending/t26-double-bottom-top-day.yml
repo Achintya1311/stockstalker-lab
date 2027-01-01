@@ -1,0 +1,5 @@
+id: t26-double-bottom-top-day
+strategy: strategies.t26_double_bottom_top
+split: train
+horizon: day
+dates: {start: '2015-01-01', end: '2020-12-31'}
