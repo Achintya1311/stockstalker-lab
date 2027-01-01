@@ -1,4 +1,4 @@
-"""T26: internal bar strength, faded (`cards/T26.yml`).
+"""T27: internal bar strength, faded (`cards/T27.yml`).
 
 IBS = (close - low) / (high - low) of the last bar, and score = 0.5 - IBS: a close near the
 day's low is bullish, near its high bearish. A trading convention (the published template buys an
@@ -35,5 +35,5 @@ def score(history: pd.DataFrame) -> pd.Series:
 def rules_fired(history: pd.DataFrame, symbol: str) -> str:
     s = score(history[history["symbol"] == symbol])
     if symbol not in s.index:
-        return "T26 internal bar strength: no range, or a close at the midpoint, abstain"
-    return f"T26 internal bar strength: close at {0.5 - s[symbol]:.0%} of the day's range, {'bullish' if s[symbol] > 0 else 'bearish'}"
+        return "T27 internal bar strength: no range, or a close at the midpoint, abstain"
+    return f"T27 internal bar strength: close at {0.5 - s[symbol]:.0%} of the day's range, {'bullish' if s[symbol] > 0 else 'bearish'}"

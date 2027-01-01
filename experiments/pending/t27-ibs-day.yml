@@ -1,5 +1,5 @@
-id: t26-ibs-day
-strategy: strategies.t26_ibs
+id: t27-ibs-day
+strategy: strategies.t27_ibs
 split: train
 horizon: day
 dates: {start: '2015-01-01', end: '2020-12-31'}
