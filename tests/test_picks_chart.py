@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 
-from picks.chart import BARS, chart_for, swing_levels
+from picks.chart import BARS, chart_for, regression_channel, swing_levels
 from tests.test_o01_order_block import _bull_setup, _flat, _history
 
 
@@ -42,3 +42,17 @@ def test_flat_bars_have_no_levels_and_chart_levels_stay_inside_the_scale():
     assert swing_levels(_bars([50] * 20)) == []
     c = chart_for(_history(_bull_setup([(105.0, 104.0), (104.0, 101.0)])), "AAA")
     assert all(0 <= x["at"] <= 100 and 0 <= x["from"] < BARS for x in c.get("levels", []))
+
+
+def test_regression_channel_matches_known_answers():
+    assert regression_channel([10.0, 20.0, 30.0, 40.0]) == {"start": 10.0, "end": 40.0, "half": 0.0, "r2": 1.0}
+    # y = 1, -1, -1, 1: slope 0, mean 0, sd 1, so the band is 2 and the line explains nothing
+    c = regression_channel([1.0, -1.0, -1.0, 1.0])
+    assert (abs(c["start"]), abs(c["end"]), c["half"], c["r2"]) == (0.0, 0.0, 2.0, 0.0)
+    assert regression_channel([50.0] * 20) is None
+
+
+def test_chart_channel_is_fitted_on_the_published_bars():
+    c = chart_for(_history(_bull_setup([(105.0, 104.0), (104.0, 101.0)])), "AAA")
+    assert c["channel"] == regression_channel([b[3] for b in c["bars"]])
+    assert chart_for(_history(_flat(70)), "AAA")["channel"]["r2"] == 0.0   # a sideways zigzag: a line explains nothing
