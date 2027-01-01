@@ -2097,6 +2097,24 @@
     "n": 260,
     "coverage": 0.8414239482200647
    },
+   "hmm-a05b-not-week": {
+    "mean": 0.019175275045883088,
+    "lo": -0.013238128200623912,
+    "hi": 0.053017285968050866,
+    "p_le0": 0.1175,
+    "block": 1,
+    "n": 160,
+    "coverage": 0.517799352750809
+   },
+   "hmm-a05b-week": {
+    "mean": 0.037298861385366394,
+    "lo": 0.0011390177080260943,
+    "hi": 0.07268889046727497,
+    "p_le0": 0.023,
+    "block": 2,
+    "n": 100,
+    "coverage": 0.32362459546925565
+   },
    "i01-momentum-score-week": {
     "mean": 0.012299731330299742,
     "lo": -0.01570764131754872,
@@ -2441,7 +2459,7 @@
    }
   },
   "joint": {
-   "n_models": 111,
+   "n_models": 113,
    "block": 1,
    "twins": {
     "b2-a04-relative-week": "a04-52-week-high-week",
@@ -2525,6 +2543,8 @@
     "h04-return-seasonality-week",
     "h05-intermediate-momentum-week",
     "h06-downside-beta-week",
+    "hmm-a05b-not-week",
+    "hmm-a05b-week",
     "i01-momentum-score-week",
     "i02-low-vol-level-week",
     "o00-placebo-week",
@@ -3566,10 +3586,19 @@
     "block": 1,
     "n": 527,
     "coverage": 0.3592365371506476
+   },
+   "t27-ibs-day": {
+    "mean": -0.007760194978325756,
+    "lo": -0.018953924174598128,
+    "hi": 0.002999184266769209,
+    "p_le0": 0.9175,
+    "block": 1,
+    "n": 1467,
+    "coverage": 1.0
    }
   },
   "joint": {
-   "n_models": 110,
+   "n_models": 111,
    "block": 1,
    "twins": {
     "exit-e2a-fixed-day": "e2a-day",
@@ -4622,10 +4651,19 @@
     "block": 2,
     "n": 406,
     "coverage": 0.2767552828902522
+   },
+   "t27-ibs-day": {
+    "mean": 0.025982382063969477,
+    "lo": 0.014946539673608676,
+    "hi": 0.03749874540550751,
+    "p_le0": 0.0,
+    "block": 2,
+    "n": 1467,
+    "coverage": 1.0
    }
   },
   "joint": {
-   "n_models": 108,
+   "n_models": 109,
    "block": 1,
    "twins": {
     "exit-e2a-fixed-day": "e2a-day",
@@ -4694,6 +4732,7 @@
     "t06-bollinger-pctb-day",
     "t13-williams-r-day",
     "t15-adx-regime-day",
+    "t27-ibs-day",
     "exit-e2a-fixed-day",
     "exit-e2a-time-day",
     "exit-e2a-trail-day",
