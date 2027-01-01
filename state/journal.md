@@ -5744,3 +5744,65 @@ bar). Replay for CONSENSUS_DBU_V1 was in progress at 06:00Z; CONSENSUS_WB_V2 and
 E2A_F11_FB still open (`state/engine-issues.md`); next roster window Fri 13 Nov before 12:00 UTC.
 2026-11-12 C1 (orchestrator worker): built the combined-strategy ingredient gates G1-G8 (`strategies/g_gates.py`, rules per trigger in its docstring; RESEARCH.md sections 4-5), 28 trigger x gate cells plus 28 complements as thin generated modules (`scripts/gen_g_cells.py`), shared audit `strategies/g_gates_audit.py`, family card `cards/COMPOSITE_INGREDIENTS.yml`, 28 catalog rows (queued) and 56 train replays in `experiments/pending/g-*.yml`. Skipped: E2A x G7, T04 x G1 (identities per RESEARCH.md), T04 x G2 (G2 cannot drop a T04 pick), A05B x G3 (no move to adjust). No numbers yet; nothing tuned.
 2026-11-12 C4 + C1-table (orchestrator worker): batch-2 gates G9 pullback in a leader (T04, A05B) and G10 market trend switch (all four triggers) in `strategies/g_gates.py`, 6 cells + 6 complements generated, 12 train replays held in `experiments/held/c4/` (plus `t22-vcp-day.yml`; T22 code is horizon-agnostic, card says week); `scripts/gen_g_cells.py --queue` now writes one batch (`--batch`, default 2) and skips any id already pending, held or done. New `scripts/composite_ingredients.py` builds `research/diagnostics/composite_ingredients.md` and `reports/composite_ingredients.json` (train, top selection; no bootstrap interval because picks.json has no per-pick outcomes; by-year sign read instead): 17 cells with results, C2 screen marks G_A05B_G5 and G_A01_G8 as qualifying, 17 pending. Nothing tuned.
+
+## 2027-01-01 restart audit (catch-up entry, 12 Nov 2026 to 1 Jan 2027)
+
+Written at restart from lab commits, `experiments/done/`, `ledger/` and the hub's
+`projects/combined-strategy/` notes (dated 12-15 Nov; hub main last moved 23 Nov). Train numbers are
+train only; "released" means the reusable holdout's answer, which returns the train value when
+validation is within about 3 points, so a held answer is not an exact validation edge. No test look
+has been spent (`ledger/test_looks.csv` still absent). No roster change in this entry.
+
+12-13 Nov, COMPOSITE_V1: gates G1-G10 were pre-declared against the four live triggers, each judged
+against its trigger alone and its complement. Only day bearish improved on its live rule: E2A+G2
+train +8.31, released held at +8.31, against E2A released +6.72. Day bullish (T04+G3/G4/G7/G9)
+train +6.08 fell to released +2.45 against plain T04 released +4.36; week bullish (A05B+G5) train
++3.80 fell to released +0.19 against A05B released +2.23; week bearish (A01+G8) train +3.06 held at
++3.06 but added nothing over A01 released +4.73. Filtering day bullish is closed.
+
+13-14 Nov, COMPOSITE_V2: 46 of 60 vote/boost/threshold settings ran (all 32 week, 14 of 28 day;
+the rest were skipped, not tested-and-failed). Day bullish vote-of-four train +5.80 fell to released
+-2.17 against plain T04 +4.36: clear failure on unseen data. Day bearish vote-of-four train +9.58,
+released +7.16, no practical gain over the simpler E2A+G2. Week bullish G5 at the 40th percentile
+(train +3.96, released held near +3.96) against the median threshold's fall to +0.19 is threshold
+instability, not evidence. Note for the record: this search sits under SPEC section 8 train tuning;
+the restart brief's one-parameter-set rule is stricter and governs new cards.
+
+14 Nov, other families (train unless stated): confluence of seven, no minimum count qualified on
+any table; month horizon, best bullish 12-1 momentum about +2.5 and not solid, bearish weekly
+reversal held a month +3.8; exit plans, E2A paid after costs (profit factor 1.15), T04 lost under
+every plan, A01/A05B about zero; published setups, only Turtle Soup bearish notable (week train
++5.0, released +2.6, below A01's +4.73). Month horizon and payoff scoring have no SPEC wording, so
+neither can affect a live table until SPEC is amended.
+
+14-15 Nov, bullish plan B1-B6: no trial passed the pre-declared train bar, zero validation queries
+spent. B1 week payoff t 2.2 on only 194 picks; B2 relative yardstick edges +0.5 to +1.8 with t below
+1.1; B3 wider baskets positive in 2 of 5 years; B4A put-writing -1.3; B4B skipped as a near-duplicate
+of E2B and still held; B5 week +7.1 on 305 picks with negative move after costs. B6 results-day
+drift parked: no free, reliable results-date history back to 2015 proven. Conclusion stands: the
+bearish side has rules that work in backtest; the bullish side has none that pays after costs.
+Strong-signal-only bullish tables remain an open decision for AB, as do the every-day day-bearish
+table and the SPEC amendment.
+
+20 Nov roster window: day bearish switched to COMPOSITE_V1 (E2A AND G2), AB approved 14 Nov
+(`99c79cc`, supervised). The live record before 20 Nov is plain E2A, so the day-bearish live sample
+mixes two rules. All four tables remain provisional; none has passed the roster gates.
+
+22 Nov: F13 OI state per stock in the X-Ray, sector map committed, OI summed over all expiries
+(`64b9191`, `e82a861`). Last research commit before the restart; last replay 15 Nov.
+
+23 Nov to 31 Dec: automation only. Daily dataset, intraday archive and live picks kept running;
+dataset manifest 31 Dec: 2015-01-01 to 2026-12-31, 2,964 trading days, 5,088,394 rows. Live samples
+to 31 Dec (too small to prove anything): day bullish 48.6% vs market 50.7% (105 scored), day bearish
+49.0% vs 48.5% (51), week bullish 65.7% vs 50.2% (35), week bearish 62.9% vs 49.4% (35).
+
+1 Jan 2027: regression channel added to each pick's chart (`518f598`), then a dry live run. Restart
+audit: 102 stale `queued`/`held` rows in `cards/catalog.csv` already had results in
+`experiments/done/`; statuses corrected to their train top-selection edges, and one malformed
+A01_I01F row that broke CSV parsing was fixed. The 22 remaining `held` rows match files still in
+`experiments/held/` (14 composite-v2 day configs, 7 confluence ablations, B4B). CONSENSUS_DBU_V1,
+CONSENSUS_WB_V2 and F19 have results but no diagnostics yet; that is Step 3. The waiting IBS/HMM
+work is on branch `port/t26-ibs-h1-hmm` (`e8b3bf6`, CI passed: 1,830 passed, 4 skipped), but main
+then gained `132b335`, a double bottom/top strategy that also uses ID T26 and whose train replays
+are already queued, so it keeps T26; the unreplayed IBS rule will be renamed T27, the branch
+updated onto latest main, and the merge held until the running replay finishes. That is Step 2.

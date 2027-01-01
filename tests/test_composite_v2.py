@@ -326,7 +326,7 @@ def test_card_and_catalog_rows_cover_every_config():
     assert {k: list(v) for k, v in C.CANDIDATES.items()} == card["default_params"]["candidates"]
     rows = {r[0]: r for r in csv.reader(CATALOG.read_text().splitlines()) if r}
     for t, k in C.CONFIGS:
-        assert C.config_id(t, k) in rows and rows[C.config_id(t, k)][-1] == "held"
+        assert C.config_id(t, k) in rows and (rows[C.config_id(t, k)][-1] == "held" or rows[C.config_id(t, k)][-1].startswith("train:"))
     text = CARD.read_text().lower()
     for word in (" buy", " sell", "target"):
         assert word not in text
