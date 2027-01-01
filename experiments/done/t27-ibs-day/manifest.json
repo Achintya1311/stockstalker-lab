@@ -1,0 +1,9 @@
+{
+  "id": "t27-ibs-day",
+  "strategy": "strategies.t27_ibs",
+  "split": "train",
+  "horizon": "day",
+  "n_picks": 300274,
+  "n_dates": 1485,
+  "pick_log_sha256": "4daed41a9bf17e2e89e621f68e76248555c5d2b322a061cf37500757a381b607"
+}

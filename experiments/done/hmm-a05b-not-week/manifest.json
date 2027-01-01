@@ -1,0 +1,9 @@
+{
+  "id": "hmm-a05b-not-week",
+  "strategy": "strategies.hmm_a05b_not",
+  "split": "train",
+  "horizon": "week",
+  "n_picks": 16806,
+  "n_dates": 160,
+  "pick_log_sha256": "84108273ddecad83b84ea55337ad4f25e3d6c948fa7c99c46e92a828fa8c22e8"
+}

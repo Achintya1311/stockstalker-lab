@@ -1,5 +1,0 @@
-id: hmm-a05b-week
-strategy: strategies.hmm_a05b
-split: train
-horizon: week
-dates: {start: '2015-01-01', end: '2020-12-31'}

@@ -2,7 +2,7 @@
 
 Train split only (2015 to 2020), the picks a table would publish, ranked by t (how hard the result is to explain by luck). A **candidate** for the provisional rule (SPEC.md section 10) has at least 500 picks, positive edge and positive directional move after costs; it still needs a validation query. Rebuilt by `engine/run_queue.py` on every replay.
 
-Trials recorded: 465. Gate 2's bar at that count: t >= 4.53.
+Trials recorded: 469. Gate 2's bar at that count: t >= 4.54.
 
 Month rows: four-week holds that overlap week to week; their t is a block t over 8 consecutive pick dates (see each results.md).
 
@@ -54,6 +54,7 @@ Month rows: four-week holds that overlap week to week; their t is a block t over
 | q07-trend-residual-day | day | bearish | 7317 | 57.24% | 54.55% | 2.66 | 4.61 | yes | -0.02 | 100.00% |  |
 | q06-wick-balance-day | day | bullish | 7335 | 47.54% | 44.96% | 2.58 | 4.61 | yes | -0.42 | 100.00% |  |
 | f07-high-push-fade-day | day | bearish | 7235 | 57.29% | 54.59% | 2.69 | 4.57 | yes | 0.00 | 100.00% | candidate |
+| t27-ibs-day | day | bearish | 7323 | 57.12% | 54.54% | 2.60 | 4.52 |  | -0.02 | 100.00% |  |
 | g-t04-g8-not-day | day | bullish | 3631 | 49.16% | 45.17% | 4.37 | 4.51 |  | -0.40 | 100.00% |  |
 | g-e2a-g10-not-day | day | bearish | 1457 | 61.70% | 55.85% | 6.73 | 4.48 |  | 0.09 | 80.00% | candidate |
 | t06-bollinger-pctb-day | day | bearish | 5509 | 58.07% | 54.94% | 3.35 | 4.39 |  | -0.03 | 100.00% |  |
@@ -147,6 +148,7 @@ Month rows: four-week holds that overlap week to week; their t is a block t over
 | g-a01-g3-week | week | bearish | 1538 | 53.19% | 50.91% | 2.48 | 1.83 |  | 0.02 | 83.33% | candidate |
 | composite-v2-week-bearish-boost-w0p5-week | week | bearish | 1538 | 53.12% | 50.91% | 2.42 | 1.82 |  | 0.12 | 83.33% | candidate |
 | g-a05b-g1-week | week | bullish | 1336 | 50.75% | 48.87% | 2.41 | 1.82 |  | -0.65 | 66.67% |  |
+| hmm-a05b-week | week | bullish | 500 | 51.80% | 48.07% | 3.73 | 1.81 |  | -0.47 | 100.00% |  |
 | g05-residual-reversal-week | week | bearish | 1495 | 53.38% | 50.98% | 2.40 | 1.79 |  | 0.11 | 66.67% | candidate |
 | h02-idiosyncratic-volatility-week | week | bullish | 1545 | 51.00% | 48.89% | 2.11 | 1.77 |  | -0.46 | 100.00% |  |
 | f09-volume-backed-fall-day | day | bullish | 7235 | 45.96% | 44.99% | 0.96 | 1.75 |  | -0.54 | 83.33% |  |
@@ -209,6 +211,7 @@ Month rows: four-week holds that overlap week to week; their t is a block t over
 | g-a01-g5-not-week | week | bearish | 615 | 52.36% | 49.76% | 2.60 | 1.19 |  | -0.08 | 60.00% |  |
 | q03-up-day-balance-day | day | bearish | 7325 | 55.19% | 54.53% | 0.66 | 1.19 |  | -0.12 | 83.33% |  |
 | t05-macd-crossover-week | week | bearish | 1008 | 53.27% | 51.11% | 2.02 | 1.19 |  | 0.22 | 66.67% | candidate |
+| hmm-a05b-not-week | week | bullish | 800 | 51.25% | 49.33% | 1.92 | 1.18 |  | -0.46 | 80.00% |  |
 | t20-volume-breakout-day | day | bearish | 2985 | 55.75% | 54.54% | 1.23 | 1.17 |  | -0.06 | 66.67% |  |
 | i02-low-vol-level-week | week | bullish | 1300 | 50.69% | 48.85% | 1.85 | 1.17 |  | -0.33 | 60.00% |  |
 | f04-open-volume-corr-day | day | bullish | 7335 | 45.59% | 44.96% | 0.63 | 1.17 |  | -0.49 | 83.33% |  |
@@ -393,6 +396,7 @@ Month rows: four-week holds that overlap week to week; their t is a block t over
 | r02b-turtle-soup-plus-one-day | day | bearish | 1037 | 55.16% | 55.68% | -2.23 | -1.37 |  | -0.05 | 16.67% |  |
 | t03-rsi-thresholds-day | day | bullish | 4896 | 44.40% | 44.95% | -1.13 | -1.38 |  | -0.59 | 33.33% |  |
 | f03-conditional-reversal-day | day | bullish | 7334 | 44.18% | 44.96% | -0.77 | -1.39 |  | -0.66 | 50.00% |  |
+| t27-ibs-day | day | bullish | 7330 | 44.19% | 44.96% | -0.78 | -1.41 |  | -0.61 | 16.67% |  |
 | t01-sma-crossover-week | week | bullish | 1499 | 47.10% | 48.80% | -1.81 | -1.45 |  | -1.09 | 33.33% |  |
 | t26-double-bottom-top-day | day | bearish | 673 | 49.93% | 54.34% | -3.14 | -1.54 |  | -0.02 | 33.33% |  |
 | q02-return-volume-corr-week | week | bullish | 1545 | 46.99% | 48.89% | -1.90 | -1.58 |  | -0.51 | 33.33% |  |
